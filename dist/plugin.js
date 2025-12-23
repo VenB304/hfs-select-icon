@@ -1,5 +1,5 @@
 exports.description = "Enhances 'Select Mode' by allowing selection via file icons and names.";
-exports.version = 2;
+exports.version = 3;
 exports.apiRequired = 10.0;
 exports.repo = "VenB304/select-icon";
 

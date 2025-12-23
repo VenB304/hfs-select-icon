@@ -1,5 +1,6 @@
 'use strict'; {
     const HFS = window.HFS;
+    const conf = HFS.getPluginConfig();
 
     // We use capture=true to intercept the event before HFS's internal handlers
     window.addEventListener('click', onClick, true);
@@ -33,7 +34,7 @@
         if (!entry) return;
 
         // 3. Check Configs
-        const conf = HFS.getPluginConfig();
+        // 3. Check Configs
         const onIcon = conf.selectOnIcon ?? true;
         const onName = conf.selectOnName ?? true;
         const preventNav = conf.preventNavigation ?? true;
